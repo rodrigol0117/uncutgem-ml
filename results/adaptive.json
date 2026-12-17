@@ -1,0 +1,26 @@
+{
+ "median_abs_err_mT": {
+  "uniform": {
+   "5": 1.0184596935298114,
+   "10": 0.6537887059410972,
+   "30": 0.3090944795125532,
+   "100": 0.17846117980273757
+  },
+  "smart": {
+   "5": 1.2118785576503308,
+   "10": 0.8515844907133392,
+   "30": 0.3369928773372086,
+   "100": 0.20536696623939799
+  }
+ },
+ "budgets_in_full_sweeps": [
+  5,
+  10,
+  30,
+  100
+ ],
+ "n_units": 400,
+ "estimator": "GemNet + calibration for both strategies",
+ "result": "NEGATIVE in this simple version: smart sweeping is not better than uniform",
+ "note": "SIMULATED. GemNet was trained only on evenly measured sweeps."
+}

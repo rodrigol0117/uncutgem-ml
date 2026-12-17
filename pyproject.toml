@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uncutgem-ml"
+version = "0.2.0"
+description = "Open ML signal processing for the Uncut Gem open-source NV-diamond quantum sensor (research prototype, trained on simulated data)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    # Intel Macs stop at torch 2.2.x, which was built against numpy 1.x and
+    # crashes with numpy 2 ("Could not infer dtype of numpy.float32").
+    "numpy<2; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "scipy>=1.10",
+    "torch>=2.0",
+]
+
+[project.optional-dependencies]
+device = ["pyserial>=3.5"]
+dev = ["pytest", "matplotlib", "jupyter", "nbformat"]
+
+[project.scripts]
+uncutgem = "uncutgem_ml.cli:main"
+
+[tool.setuptools]
+packages = ["uncutgem_ml"]
+
+[tool.setuptools.package-data]
+uncutgem_ml = ["data/*", "weights/*.pt"]

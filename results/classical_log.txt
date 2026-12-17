@@ -1,0 +1,15 @@
+in_distribution: fit 2.466  fit+cal 1.617  peak 2.466
+unseen_interference_shape: fit 2.411  fit+cal 1.657  peak 2.826
+bad_led_off_match: fit 2.549  fit+cal 1.756  peak 2.393
+wider_dips: fit 2.876  fit+cal 2.075  peak 2.783
+stronger_field: fit 3.586  fit+cal 3.582  peak 4.919
+clean_lab_like: fit 0.041  fit+cal 0.073  peak 0.920
+few_sweeps: fit 2.884  fit+cal 2.700  peak 2.787
+sweeps_1: fit 3.242  fit+cal 3.147  peak 2.786
+sweeps_3: fit 3.579  fit+cal 3.669  peak 3.087
+sweeps_10: fit 2.887  fit+cal 2.786  peak 2.516
+sweeps_30: fit 3.121  fit+cal 2.157  peak 2.658
+sweeps_100: fit 2.302  fit+cal 1.814  peak 2.619
+sweeps_300: fit 3.035  fit+cal 1.338  peak 2.512
+sweeps_1000: fit 2.575  fit+cal 1.210  peak 2.404
+units: fit 2.362  fit+cal 1.230  peak 2.430

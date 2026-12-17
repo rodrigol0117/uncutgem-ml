@@ -1,0 +1,6 @@
+numpy>=1.26
+numpy<2; sys_platform == "darwin" and platform_machine == "x86_64"  # Intel Mac: torch 2.2 needs numpy 1.x
+scipy>=1.11
+matplotlib>=3.8
+torch>=2.2
+jupyter
